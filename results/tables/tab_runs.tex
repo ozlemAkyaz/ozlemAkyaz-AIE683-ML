@@ -1,0 +1,10 @@
+Every number in the tables and figures comes from a results file that stores the MLflow run ID that produced it (\texttt{results/*.csv}, tracking store \texttt{mlflow.db}). The runs behind each result (first 8 characters of the IDs) are:
+\begin{itemize}[leftmargin=1.2em]
+\scriptsize
+\item Simulator verification (Sec.~V-A): experiment \texttt{00\_verification}, run c319e909
+\item Data generation and hashes (Sec.~IV-A, Fig.~\ref{fig:dispersion}): experiment \texttt{01\_data}, run 2919aabc
+\item RQ1 accuracy, E2 bias, $\rho$, permutation importance (Table~\ref{tab:rq1}): experiment \texttt{02\_rq1\_surrogates}, 20 runs, one per scale and model (e.g. 354d3be6)
+\item RQ1 repeated CV (Table~\ref{tab:cv}): experiment \texttt{02b\_rq1\_repeated\_cv}, runs cc6c5702, 87b964a5, 1f7fe9ed, 9ad58034
+\item CEP estimators (Table~\ref{tab:cep}, Figs.~\ref{fig:cep}, \ref{fig:speedup}): experiment \texttt{03\_cep\_estimators}, runs 5349ac3a, 59640a31, aa64033e, 9b5e7556
+\item Impact regions (Table~\ref{tab:regions}): experiment \texttt{04\_regions}, runs bc747b9f, aec41772, a550b231, 17ff5b1c
+\end{itemize}

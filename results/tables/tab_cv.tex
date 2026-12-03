@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{\normalfont $10\times5$ Repeated Cross-Validation Inside the Training Pool (Nested Tuning). Mean test RMSE of the impact point [m]. Bold: best model per scale. Other entries are marked $^{*}$ when they are worse than the best after the corrected resampled $t$-test and Holm's correction ($p<0.05$).}
+\label{tab:cv}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}l cccc@{}}
+\toprule
+Model & $s=0.5$ & $s=1$ & $s=2$ & $s=4$ \\
+\midrule
+OLS & 21.9$^{*}$ & 69.0$^{*}$ & 238.4$^{*}$ & 787.4$^{*}$ \\
+Ridge & 21.9$^{*}$ & 69.0$^{*}$ & 238.5$^{*}$ & 787.5$^{*}$ \\
+Lasso & 21.9$^{*}$ & 69.0$^{*}$ & 238.6$^{*}$ & 787.4$^{*}$ \\
+LightGBM & 19.7$^{*}$ & 47.1$^{*}$ & 106.8$^{*}$ & 256.1$^{*}$ \\
+MLP & \textbf{11.8} & \textbf{25.0} & \textbf{62.1} & \textbf{188.1} \\
+\bottomrule
+\end{tabular}
+\end{table}

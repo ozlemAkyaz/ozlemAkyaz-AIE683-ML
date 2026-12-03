@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\caption{\normalfont 99\% Impact Regions ($\alpha=0.01$). 200 calibration draws per setting. Cov.: mean coverage on the reference pool [\%] (5th percentile over draws in parentheses); Area: mean area relative to C1 with the same $n$. C1 with $n=20{,}000$ is fitted to the whole estimation pool and shows the effect of the Gaussian assumption alone. A reference-pool coverage of 99\% has a Clopper--Pearson half-width of about 0.14 points.}
+\label{tab:regions}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}ll cc c cc c cc c cc@{}}
+\toprule
+ & & \multicolumn{2}{c}{$s=0.5$} && \multicolumn{2}{c}{$s=1$} && \multicolumn{2}{c}{$s=2$} && \multicolumn{2}{c}{$s=4$} \\
+\cmidrule{3-4}\cmidrule{6-7}\cmidrule{9-10}\cmidrule{12-13}
+Region & $n$ & Cov. & Area && Cov. & Area && Cov. & Area && Cov. & Area \\
+\midrule
+C1 Gaussian & 20{,}000 & 98.89 & -- && 98.89 & -- && 98.90 & -- && 97.92 & -- \\
+C1 Gaussian & 200 & 98.75 (98.0) & 1 && 98.75 (98.1) & 1 && 98.76 (98.0) & 1 && 97.73 (96.3) & 1 \\
+C2 conformal & 200 & 98.98 (97.0) & 1.10 && 98.93 (97.3) & 1.10 && 98.93 (97.7) & 1.13 && 98.82 (97.5) & 1.27 \\
+C1 Gaussian & 500 & 98.83 (98.3) & 1 && 98.86 (98.5) & 1 && 98.86 (98.4) & 1 && 97.85 (97.2) & 1 \\
+C2 conformal & 500 & 98.94 (98.0) & 1.04 && 99.05 (98.3) & 1.07 && 99.03 (98.3) & 1.10 && 98.79 (98.0) & 1.21 \\
+\bottomrule
+\end{tabular}
+\end{table*}

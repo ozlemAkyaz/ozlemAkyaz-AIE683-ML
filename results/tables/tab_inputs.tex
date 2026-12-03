@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\caption{\normalfont Uncertain Inputs. Each standard deviation $\sigma_0$ is multiplied by the scale $s$.}
+\label{tab:inputs}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcc l@{}}
+\toprule
+Input & Nominal & $\sigma_0$ & Distribution \\
+\midrule
+Total impulse factor & 1 & 0.01 & normal ($I=6026$~N\,s) \\
+Burn-time factor & 1 & 0.02 & normal ($t_b=3.9$~s) \\
+Thrust misalignment $\delta$ [deg] & 0 & 0.1 & half-normal \\
+Misalignment azimuth $\varphi$ [deg] & -- & -- & uniform $[0,360)$, not scaled \\
+Dry mass [kg] & 14 & 0.1 & normal \\
+Drag-coefficient factor & 1 & 0.05 & normal ($C_D=0.5$) \\
+Rail elevation [deg] & 84 & 0.5 & normal \\
+Rail azimuth [deg] & 90 & 1 & normal \\
+Wind speed at 10 m [m/s] & 4 & 1 & normal, $\ge 0$ \\
+Wind heading $\psi$ [deg] & 0 & 10 & normal \\
+Wind-shear exponent $a$ & 0.14 & 0.02 & normal, $\ge 0.02$ \\
+Sea-level temperature [K] & 288.15 & 3 & normal \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\columnwidth}{\scriptsize Fixed: propellant mass 2.96~kg, diameter 0.127~m, rail length 5.2~m.}
+\end{table}
